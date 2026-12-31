@@ -141,8 +141,8 @@
     const titles = [
         'Élève-Ingénieur Cybersécurité',
         'Sécurité Cloud & Architectures Hybrides',
-        'Spécialiste Réseaux & SIEM / SOC',
-        'Étudiant en Ingénierie Informatique'
+        'SOC / SIEM & Simulation d\'Attaque',
+        'Recherche Stage PFE — Février 2027'
     ];
     let titleIdx = 0;
     let charIdx = 0;
